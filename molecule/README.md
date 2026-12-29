@@ -26,8 +26,6 @@ To utilize Molecule you need to prepare several requirements:
   - **Ubuntu** (18.04 or newer, although [20.04 may be problematic](https://github.com/mother-of-all-self-hosting/mash-playbook/blob/main/docs/ansible.md#supported-ansible-versions) if you run the Ansible playbook on it)
 - `root` access on the computer which Molecule runs against
 - [Ansible](http://ansible.com/) program
-- [agru](https://github.com/etkecc/agru/)
-  - Combined with [Shell](https://docs.ansible.com/projects/molecule/configuration/#shell), agru updates dependencies faster than Ansible Galaxy
 - [Python](https://www.python.org/)
   - Most distributions install Python by default, but some don't (e.g. Ubuntu 18.04) and require manual installation (something like `apt-get install python3`)
 - [Docker](https://www.docker.com)

@@ -5,8 +5,10 @@
 
 ---
 dependency:
-  name: shell
-  command: agru -r molecule/**/requirements.yml -p ~/.ansible/roles
+  name: galaxy
+  options:
+    requirements-file: requirements.yml
+    force: true
 driver:
   name: docker
 platforms:
